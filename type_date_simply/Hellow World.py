@@ -32,4 +32,14 @@ n = int(input("Ingresa un numero: "))
 suma = n * (n + 1) / 2
 print(f'La suma de los primeros números enteros desde 1 hasta {n} es {suma}')
 
+"""7 --Escribir un programa que pida al usuario su peso (en kg) y estatura (en metros), 
+calcule el índice de masa corporal y lo almacene en una variable, y muestre por pantalla la 
+frase Tu índice de masa corporal es <imc> donde <imc> es el índice de masa corporal calculado 
+redondeado con dos decimales."""
+
+weight = float(input("Enter your weight: "))
+height = float(input("Enter your height: "))
+
+imc = (weight / (height ** 2))
+print(f'Tu índice de mas corpotal es: {round(imc, 6)}')
 
