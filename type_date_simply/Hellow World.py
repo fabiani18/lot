@@ -43,3 +43,16 @@ height = float(input("Enter your height: "))
 imc = (weight / (height ** 2))
 print(f'Tu índice de mas corpotal es: {round(imc, 6)}')
 
+###### CADENAS###
+
+"""Escribir un programa que pregunte el nombre del usuario en la consola y 
+un número entero e imprima por pantalla en líneas distintas el nombre del usuario tantas 
+veces como el número introducido."""
+
+name = input("What is your name: ")
+num = int(input("Enter a number: "))
+
+for i in range(num):
+    result = name * i
+    print(f'{result}')
+
